@@ -1,7 +1,7 @@
 {
   "name": "@king-3/file-kit",
   "type": "module",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "packageManager": "pnpm@10.25.0",
   "description": "多功能文件工具箱（Base64 转换 · 视频转音频 · 加密/解密）",
   "author": "king3 <king3.wm@gmail.com>",
@@ -44,7 +44,7 @@
   "scripts": {
     "fkt": "node bin/cli.js",
     "dev": "tsx src/cli.ts",
-    "build": "tsx scripts/build.ts",
+    "build": "tsdown",
     "format": "prettier --write .",
     "lint": "eslint",
     "lint:fix": "eslint --fix",
@@ -61,13 +61,13 @@
     "execa": "^9.6.1"
   },
   "devDependencies": {
-    "@king-3/eslint-config": "^6.0.1",
-    "@king-3/prettier-config": "^3.4.0",
+    "@king3/eslint-config": "^7.1.1",
+    "@king3/prettier-config": "^2.1.1",
     "@types/node": "^25.6.0",
     "bumpp": "^10.4.1",
-    "eslint": "^10.2.1",
-    "prettier": "^3.8.3",
-    "tsdown": "^0.21.10",
+    "eslint": "^10.8.0",
+    "prettier": "^3.9.6",
+    "tsdown": "^0.22.14",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }

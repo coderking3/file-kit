@@ -1,7 +1,9 @@
 import { defineConfig } from 'tsdown'
 
 export default defineConfig({
-  entry: ['src/cli.ts'],
+  entry: ['./src/cli.ts'],
+  format: ['esm'],
+  dts: false,
   shims: true,
-  format: ['esm']
+  clean: true
 })

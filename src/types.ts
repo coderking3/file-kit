@@ -94,8 +94,4 @@ export type ProgressCallback = (percent: number, message?: string) => void
 
 // ============ 转换类型 ============
 export type ConvertType =
-  | 'base64'
-  | 'restore'
-  | 'video-to-audio'
-  | 'compress'
-  | 'decompress'
+  'base64' | 'restore' | 'video-to-audio' | 'compress' | 'decompress'
